@@ -1,0 +1,7 @@
+.build/
+.swiftpm/
+EnergyFlow.app/
+.DS_Store
+*.xcuserdata
+*.xcscmblueprint
+DerivedData/
